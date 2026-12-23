@@ -1,8 +1,6 @@
 # Hi, I'm Ubaid Ur Rehman 👋
 
-**Machine Learning & AI Engineer** · Lille, France · 🟢 **Available now** for full-time roles in France and the EU
-
-I design and ship ML systems end to end: **LLM, RAG and agent apps, computer vision, time series and edge AI**. I explore the data, build and test the model, then ship it on a server, in an app or on a small chip.
+**junior Data Scientist / Machine Learning / AI Engineer** · Lille, France. 
 
 ### 👉 [Open my portfolio](https://ubaidur404786.github.io/) for experience, projects and results
 
